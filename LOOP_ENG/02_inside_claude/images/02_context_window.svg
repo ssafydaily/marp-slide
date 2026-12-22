@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#ffffff"/>
+
+  <!-- 제목 -->
+  <text x="600" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">컨텍스트 윈도우: 세션 초기 vs 세션 후반</text>
+  <text x="600" y="62" text-anchor="middle" font-size="13" fill="#64748b">왼쪽부터 채워짐 · 영역 크기는 개념을 보여주기 위한 것 (실제 토큰 비율 아님)</text>
+
+  <!-- ================= ① 세션 초기 ================= -->
+  <rect x="20" y="110" width="115" height="100" rx="10" fill="#0f172a"/>
+  <text x="77.5" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">세션 초기</text>
+  <text x="77.5" y="177" text-anchor="middle" font-size="12" fill="#cbd5e1">입력 전</text>
+
+  <!-- 상단 구간 표시 -->
+  <path d="M150,104 V96 H530 V104" fill="none" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="340" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#312e81">고정 영역 — 입력 전에 이미 로드</text>
+  <path d="M530,104 V96 H1170 V104" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="850" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">여유 공간</text>
+
+  <g stroke="#4f46e5" stroke-width="1.5" fill="#e0e7ff">
+    <rect x="150" y="110" width="95" height="100"/>
+    <rect x="245" y="110" width="95" height="100"/>
+    <rect x="340" y="110" width="95" height="100"/>
+    <rect x="435" y="110" width="95" height="100"/>
+  </g>
+  <g text-anchor="middle" fill="#312e81">
+    <text x="197.5" y="156" font-size="13" font-weight="700">시스템</text>
+    <text x="197.5" y="175" font-size="11">프롬프트·환경</text>
+    <text x="292.5" y="156" font-size="13" font-weight="700">CLAUDE.md</text>
+    <text x="292.5" y="175" font-size="11">전체 로드</text>
+    <text x="387.5" y="156" font-size="13" font-weight="700">자동 메모리</text>
+    <text x="387.5" y="175" font-size="11">MEMORY.md</text>
+    <text x="482.5" y="156" font-size="13" font-weight="700">스킬·MCP</text>
+    <text x="482.5" y="175" font-size="11">이름·설명만</text>
+  </g>
+  <rect x="530" y="110" width="640" height="100" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="850" y="157" text-anchor="middle" font-size="15" font-weight="700" fill="#64748b">비어 있음</text>
+  <text x="850" y="178" text-anchor="middle" font-size="12" fill="#94a3b8">스킬 본문·MCP 스키마는 필요할 때 로드</text>
+
+  <!-- 진행 -->
+  <path d="M77.5,214 V276" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="88" y="250" font-size="12" font-weight="700" fill="#334155">작업 진행</text>
+
+  <!-- ================= ② 세션 후반 ================= -->
+  <rect x="20" y="285" width="115" height="100" rx="10" fill="#0f172a"/>
+  <text x="77.5" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">세션 후반</text>
+  <text x="77.5" y="352" text-anchor="middle" font-size="12" fill="#cbd5e1">작업 누적</text>
+
+  <path d="M150,279 V271 H530 V279" fill="none" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="340" y="263" text-anchor="middle" font-size="13" font-weight="700" fill="#312e81">고정 영역 — 작게 유지할수록 유리</text>
+  <path d="M530,279 V271 H1170 V279" fill="none" stroke="#d97757" stroke-width="1.5"/>
+  <text x="850" y="263" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">작업하며 누적 → 점점 가득 참</text>
+
+  <g stroke="#4f46e5" stroke-width="1.5" fill="#e0e7ff">
+    <rect x="150" y="285" width="95" height="100"/>
+    <rect x="245" y="285" width="95" height="100"/>
+    <rect x="340" y="285" width="95" height="100"/>
+    <rect x="435" y="285" width="95" height="100"/>
+  </g>
+  <g text-anchor="middle" fill="#312e81">
+    <text x="197.5" y="331" font-size="13" font-weight="700">시스템</text>
+    <text x="197.5" y="350" font-size="11">프롬프트·환경</text>
+    <text x="292.5" y="331" font-size="13" font-weight="700">CLAUDE.md</text>
+    <text x="292.5" y="350" font-size="11">전체 로드</text>
+    <text x="387.5" y="331" font-size="13" font-weight="700">자동 메모리</text>
+    <text x="387.5" y="350" font-size="11">MEMORY.md</text>
+    <text x="482.5" y="331" font-size="13" font-weight="700">스킬·MCP</text>
+    <text x="482.5" y="350" font-size="11">이름·설명만</text>
+  </g>
+
+  <g stroke="#d97757" stroke-width="1.5">
+    <rect x="530" y="285" width="110" height="100" fill="#fdf2ee"/>
+    <rect x="640" y="285" width="110" height="100" fill="#fbe3d9"/>
+    <rect x="750" y="285" width="110" height="100" fill="#fdf2ee"/>
+    <rect x="860" y="285" width="90" height="100" fill="#fbe3d9"/>
+    <rect x="950" y="285" width="100" height="100" fill="#fdf2ee"/>
+    <rect x="1050" y="285" width="90" height="100" fill="#fbe3d9"/>
+  </g>
+  <g text-anchor="middle" fill="#9a3412">
+    <text x="585" y="331" font-size="13" font-weight="700">대화</text>
+    <text x="585" y="350" font-size="11">프롬프트·응답</text>
+    <text x="695" y="331" font-size="13" font-weight="700">파일 읽기</text>
+    <text x="695" y="350" font-size="11">내용 그대로</text>
+    <text x="805" y="331" font-size="13" font-weight="700">도구 출력</text>
+    <text x="805" y="350" font-size="11">테스트·검색 결과</text>
+    <text x="905" y="331" font-size="13" font-weight="700">스킬 본문</text>
+    <text x="905" y="350" font-size="11">호출 시 로드</text>
+    <text x="1000" y="331" font-size="13" font-weight="700">경로 규칙</text>
+    <text x="1000" y="350" font-size="11">하위 CLAUDE.md</text>
+    <text x="1095" y="322" font-size="13" font-weight="700">훅 출력</text>
+    <text x="1095" y="341" font-size="11">서브에이전트</text>
+    <text x="1095" y="357" font-size="11">요약</text>
+  </g>
+  <rect x="1140" y="285" width="30" height="100" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="1170" y="403" text-anchor="end" font-size="12" font-weight="700" fill="#dc2626">▲ 남은 공간 거의 없음</text>
+
+  <!-- 컴팩션 -->
+  <path d="M77.5,389 V451" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="88" y="418" font-size="12" font-weight="700" fill="#334155">자동 컴팩션</text>
+  <text x="88" y="435" font-size="11" fill="#475569">(또는 /compact &lt;지시&gt;)</text>
+
+  <!-- ================= ③ 컴팩션 후 ================= -->
+  <rect x="20" y="460" width="115" height="80" rx="10" fill="#475569"/>
+  <text x="77.5" y="496" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">컴팩션 후</text>
+  <text x="77.5" y="516" text-anchor="middle" font-size="12" fill="#e2e8f0">공간 회복</text>
+
+  <g stroke="#4f46e5" stroke-width="1.5" fill="#e0e7ff">
+    <rect x="150" y="460" width="95" height="80"/>
+    <rect x="245" y="460" width="95" height="80"/>
+    <rect x="340" y="460" width="95" height="80"/>
+    <rect x="435" y="460" width="95" height="80"/>
+  </g>
+  <g text-anchor="middle" fill="#312e81">
+    <text x="197.5" y="496" font-size="13" font-weight="700">시스템</text>
+    <text x="197.5" y="515" font-size="11">그대로 적용</text>
+    <text x="292.5" y="496" font-size="13" font-weight="700">CLAUDE.md</text>
+    <text x="292.5" y="515" font-size="11">다시 로드</text>
+    <text x="387.5" y="496" font-size="13" font-weight="700">자동 메모리</text>
+    <text x="387.5" y="515" font-size="11">다시 로드</text>
+    <text x="482.5" y="496" font-size="13" font-weight="700">스킬·MCP</text>
+    <text x="482.5" y="515" font-size="11">다시 구성</text>
+  </g>
+  <rect x="530" y="460" width="230" height="80" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="645" y="496" text-anchor="middle" font-size="13" font-weight="700" fill="#7c2d12">구조화된 요약</text>
+  <text x="645" y="515" text-anchor="middle" font-size="11" fill="#9a3412">대화·파일·도구 출력을 압축</text>
+  <rect x="760" y="460" width="410" height="80" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="965" y="505" text-anchor="middle" font-size="15" font-weight="700" fill="#64748b">다시 확보된 여유 공간</text>
+
+  <text x="150" y="570" font-size="12" font-weight="700" fill="#9a3412">⚠ 경로 범위 규칙 · 하위 폴더 CLAUDE.md · 훅이 넣은 컨텍스트는 요약 속에 사라질 수 있음</text>
+  <text x="150" y="590" font-size="12" fill="#9a3412">→ 반드시 지켜야 할 규칙은 루트 CLAUDE.md 또는 paths 없는 .claude/rules/ 에 둔다</text>
+
+  <!-- 출처 -->
+  <text x="1180" y="626" text-anchor="end" font-size="11" fill="#94a3b8">출처: code.claude.com/docs/en/context-window</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97757"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="610" fill="#ffffff"/>
+
+  <!-- 제목 -->
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Claude Code 에이전트 루프</text>
+
+  <!-- 루프 영역 -->
+  <rect x="220" y="56" width="540" height="514" rx="20" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="8 5"/>
+  <text x="240" y="84" font-size="15" font-weight="700" fill="#334155">에이전트 루프</text>
+
+  <!-- 사용자 프롬프트 -->
+  <rect x="30" y="232" width="160" height="60" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="110" y="259" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">사용자 프롬프트</text>
+  <text x="110" y="279" text-anchor="middle" font-size="12" fill="#475569">작업 요청</text>
+  <path d="M190,262 L216,262" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 세 단계: 서로 겹치는 원 (phases blend together) -->
+  <circle cx="480" cy="175" r="100" fill="#6366f1" fill-opacity="0.16" stroke="#4f46e5" stroke-width="2"/>
+  <circle cx="555" cy="305" r="100" fill="#10b981" fill-opacity="0.16" stroke="#059669" stroke-width="2"/>
+  <circle cx="405" cy="305" r="100" fill="#eab308" fill-opacity="0.18" stroke="#ca8a04" stroke-width="2"/>
+
+  <text x="480" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#312e81">① 컨텍스트 수집</text>
+  <text x="480" y="152" text-anchor="middle" font-size="12" fill="#4338ca">파일 검색 · 읽기</text>
+
+  <text x="592" y="325" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">② 작업 수행</text>
+  <text x="592" y="345" text-anchor="middle" font-size="12" fill="#047857">코드 편집 · 명령</text>
+
+  <text x="368" y="325" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">③ 결과 검증</text>
+  <text x="368" y="345" text-anchor="middle" font-size="12" fill="#a16207">테스트 실행 · 확인</text>
+
+  <rect x="428" y="237" width="104" height="58" rx="8" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1"/>
+  <text x="480" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Claude 판단</text>
+  <text x="480" y="272" text-anchor="middle" font-size="11" fill="#334155">직전 결과로</text>
+  <text x="480" y="287" text-anchor="middle" font-size="11" fill="#334155">다음 행동 결정</text>
+
+  <!-- 순환 화살표 -->
+  <path d="M577.5,93.1 A195,195 0 0 1 577.5,430.9" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M382.5,430.9 A195,195 0 0 1 382.5,93.1" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="450" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">작업이 끝날 때까지 반복</text>
+
+  <!-- 도구 -->
+  <rect x="250" y="476" width="480" height="78" rx="12" fill="#fdf2ee" stroke="#d97757" stroke-width="2"/>
+  <text x="490" y="500" text-anchor="middle" font-size="15" font-weight="700" fill="#9a3412">도구 (Tools) — 모든 단계에서 사용</text>
+  <g font-size="12" fill="#9a3412" text-anchor="middle">
+    <rect x="268" y="514" width="72" height="26" rx="13" fill="#ffffff" stroke="#e8a48a"/>
+    <text x="304" y="532">파일 작업</text>
+    <rect x="350" y="514" width="56" height="26" rx="13" fill="#ffffff" stroke="#e8a48a"/>
+    <text x="378" y="532">검색</text>
+    <rect x="416" y="514" width="56" height="26" rx="13" fill="#ffffff" stroke="#e8a48a"/>
+    <text x="444" y="532">실행</text>
+    <rect x="482" y="514" width="56" height="26" rx="13" fill="#ffffff" stroke="#e8a48a"/>
+    <text x="510" y="532">웹</text>
+    <rect x="548" y="514" width="164" height="26" rx="13" fill="#ffffff" stroke="#e8a48a"/>
+    <text x="630" y="532">코드 인텔리전스 (플러그인)</text>
+  </g>
+  <!-- 호출 / 결과 피드백 -->
+  <path d="M668,400 L668,472" fill="none" stroke="#d97757" stroke-width="2" marker-end="url(#arrow-accent)"/>
+  <text x="676" y="442" font-size="12" font-weight="700" fill="#9a3412">호출</text>
+  <path d="M296,472 L296,400" fill="none" stroke="#d97757" stroke-width="2" marker-end="url(#arrow-accent)"/>
+  <text x="288" y="436" text-anchor="end" font-size="12" font-weight="700" fill="#9a3412">결과가</text>
+  <text x="288" y="452" text-anchor="end" font-size="12" font-weight="700" fill="#9a3412">루프로</text>
+
+  <!-- 사용자 개입 -->
+  <rect x="790" y="120" width="150" height="104" rx="10" fill="#fff7ed" stroke="#d97757" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="865" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#9a3412">사용자 개입</text>
+  <text x="865" y="166" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">언제든 가능</text>
+  <text x="865" y="188" text-anchor="middle" font-size="11" fill="#9a3412">Esc: 즉시 중단</text>
+  <text x="865" y="206" text-anchor="middle" font-size="11" fill="#9a3412">메시지 입력: 방향 전환</text>
+  <path d="M790,172 L764,172" fill="none" stroke="#d97757" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-accent)"/>
+
+  <!-- 작업 완료 -->
+  <path d="M760,330 L786,330" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="300" width="150" height="60" rx="10" fill="#0f172a"/>
+  <text x="865" y="326" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">작업 완료</text>
+  <text x="865" y="345" text-anchor="middle" font-size="12" fill="#cbd5e1">사용자에게 결과 응답</text>
+
+  <!-- 출처 -->
+  <text x="940" y="598" text-anchor="end" font-size="11" fill="#94a3b8">출처: code.claude.com/docs/en/how-claude-code-works</text>
+</svg>

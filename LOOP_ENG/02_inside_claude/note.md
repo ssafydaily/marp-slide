@@ -415,6 +415,107 @@ my-project/
 - 목록을 다루는 핵심 로직은 `pytest`로 검증한다.
 ```
 
-### 01. 초기 설정
+### 01 디렉터리 생성하고 개발 환경 작성
+
+```sh
+mkdir todo-cli && cd todo-cli
+
+uv init
+uv add --dev pytest
+claude
+```
+
+### 02 CLAUDE.md 초안 작성
+
+```sh
+/init   #  프로젝트 초기화
+```
+
+- ` CLAUDE.md`
+```
+- 패키지 관리와 실행은 uv 로 한다. (pip 대신)
+- 기능을 추가하면 `uv run pytest` 를 꼭 통과시킨다.
+- CLI 입출력과 순수 로직(목록 조작)은 파일을 나눈다.
+```
+
+- 세션이 열려있다면 자동 반영되지 않으니, `/clear` 명령을 사용하거나 세션을 재시작한다.
+
+```sh
+claude --resume
+```
 
 
+### 03 플랜 모드로 계획하기
+- 계획 프롬프트
+```
+todos.json제 저장하는 todo CLI를 만드시오.
+명령은 add, list, start, done 네 가지입니다.
+목록 로직은 따로 빼서 pytest로 테스트합니다.
+먼저 파일 구조와 계획만 알려주시오.
+```
+- 실행 후 계획에 대한 질문 예상
+
+![](images/todo_cli_plan.png)
+
+- VS의 claude 도구 사용
+
+
+### 04 구현 시작
+- **Submit answers** 클릭하고 구현 진행
+  - 적절한 권한을 선택
+
+
+- 기능 수정하기
+```
+list에서 완료한 항목은 [0], 작업중 항목은 [=], 미완료는 [ ] 로 표시하시오.
+```
+
+### 05 README 작성
+- 사용법을 README.md에 작성하기
+```
+todo-cli 사용법을 README.md에 추가하시오.
+```
+
+#### 사용법
+
+```sh
+uv run todo-cli add <제목>     # 할 일 추가
+uv run todo-cli list           # 목록 보기
+uv run todo-cli start <id>     # 작업 시작 (미완료 → 작업중)
+uv run todo-cli done <id>      # 완료 처리 (작업중 → 완료)
+```
+
+할 일은 명령을 실행한 폴더의 `todos.json`에 저장됩니다. 다른 폴더에서 실행하면 다른 목록이 쓰입니다.
+
+#### 예시
+
+```sh
+$ uv run todo-cli add 우유 사기
+[ ] 1 우유 사기
+$ uv run todo-cli add 보고서 쓰기
+[ ] 2 보고서 쓰기
+$ uv run todo-cli start 2
+[=] 2 보고서 쓰기
+$ uv run todo-cli list
+[ ] 1 우유 사기
+[=] 2 보고서 쓰기
+```
+
+### 06 컨텍스트 확인
+- `/context` 명령으로 컨텍스트 확인하기
+![](images/todo_cli_context.png)
+
+- `/clear` 로 지우고 다시 확인하기
+
+-----------------
+
+## 비대화형 모드 사용해보기
+- 터미널에서 **`claude`** 명령어와 `-p` 옵션을 사용
+```sh
+claude -p "todos.json 스키마를 한줄로 설명하시오." --output-format json
+```
+
+- 테스트 통과 후 커밋 메시지 출력
+```sh
+claude -p "uv run pytest가 통과하면 커밋 메시지 초안 작성해줘" --max-turns 10
+```

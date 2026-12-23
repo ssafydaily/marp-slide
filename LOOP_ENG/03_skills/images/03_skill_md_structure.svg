@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="780" fill="#ffffff"/>
+
+  <!-- 제목 -->
+  <text x="600" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">SKILL.md 의 구조 : YAML 프론트매터 + 마크다운 본문</text>
+  <text x="600" y="62" text-anchor="middle" font-size="13" fill="#64748b">공식 문서의 pr-summary 예시를 바탕으로 구성</text>
+
+  <!-- ================= 왼쪽: 예시 파일 ================= -->
+  <rect x="20" y="85" width="580" height="545" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M20,97 a12,12 0 0 1 12,-12 H588 a12,12 0 0 1 12,12 V115 H20 z" fill="#1e293b"/>
+  <circle cx="40" cy="100" r="5" fill="#f87171"/>
+  <circle cx="58" cy="100" r="5" fill="#fbbf24"/>
+  <circle cx="76" cy="100" r="5" fill="#4ade80"/>
+  <text x="310" y="105" text-anchor="middle" font-family="Consolas,'D2Coding',monospace" font-size="13" fill="#e2e8f0">.claude/skills/pr-summary/SKILL.md</text>
+
+  <!-- 영역 강조 -->
+  <rect x="30" y="124" width="560" height="194" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="30" y="340" width="560" height="270" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+
+  <!-- 줄 번호 -->
+  <g font-family="Consolas,'D2Coding',monospace" font-size="13" fill="#94a3b8" text-anchor="end">
+    <text x="58" y="145">1</text><text x="58" y="169">2</text><text x="58" y="193">3</text>
+    <text x="58" y="217">4</text><text x="58" y="241">5</text><text x="58" y="265">6</text>
+    <text x="58" y="289">7</text><text x="58" y="313">8</text><text x="58" y="337">9</text>
+    <text x="58" y="361">10</text><text x="58" y="385">11</text><text x="58" y="409">12</text>
+    <text x="58" y="433">13</text><text x="58" y="457">14</text><text x="58" y="481">15</text>
+    <text x="58" y="505">16</text><text x="58" y="529">17</text><text x="58" y="553">18</text>
+    <text x="58" y="577">19</text><text x="58" y="601">20</text>
+  </g>
+
+  <!-- 코드 -->
+  <g font-family="Consolas,'D2Coding',monospace" font-size="15" fill="#0f172a" xml:space="preserve">
+    <text x="75" y="145" font-weight="700" fill="#4f46e5">---</text>
+    <text x="75" y="169"><tspan fill="#312e81" font-weight="700">name</tspan>: pr-summary</text>
+    <text x="75" y="193"><tspan fill="#312e81" font-weight="700">description</tspan>: Summarize changes in a</text>
+    <text x="92" y="217">pull request. Use when the user asks</text>
+    <text x="92" y="241">to review or summarize a PR.</text>
+    <text x="75" y="265"><tspan fill="#312e81" font-weight="700">argument-hint</tspan>: [focus-area]</text>
+    <text x="75" y="289"><tspan fill="#312e81" font-weight="700">allowed-tools</tspan>: Bash(gh *)</text>
+    <text x="75" y="313" font-weight="700" fill="#4f46e5">---</text>
+
+    <text x="75" y="361" font-weight="700" fill="#14532d">## Pull request context</text>
+    <text x="75" y="385">- PR diff: <tspan fill="#c2410c" font-weight="700">!`gh pr diff`</tspan></text>
+    <text x="75" y="409">- Changed files: <tspan fill="#c2410c" font-weight="700">!`gh pr diff --name-only`</tspan></text>
+
+    <text x="75" y="457" font-weight="700" fill="#14532d">## Your task</text>
+    <text x="75" y="481">Summarize this pull request in three</text>
+    <text x="75" y="505">bullet points. Focus on: <tspan fill="#be185d" font-weight="700">$ARGUMENTS</tspan></text>
+    <text x="75" y="529">Then list any risks you notice.</text>
+
+    <text x="75" y="577" font-weight="700" fill="#14532d">## Additional resources</text>
+    <text x="75" y="601">- Review checklist: <tspan fill="#1d4ed8" font-weight="700">[checklist.md](checklist.md)</tspan></text>
+  </g>
+
+  <!-- 영역 꼬리표 -->
+  <g font-size="12" font-weight="700" text-anchor="end">
+    <text x="580" y="145" fill="#4f46e5">YAML 프론트매터</text>
+    <text x="580" y="361" fill="#16a34a">마크다운 본문</text>
+  </g>
+
+  <!-- ================= 오른쪽 위: 프론트매터 설명 ================= -->
+  <rect x="620" y="85" width="560" height="245" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="620" y="85" width="8" height="245" fill="#4f46e5"/>
+  <text x="645" y="114" font-size="16" font-weight="700" fill="#312e81">① YAML 프론트매터 — 스킬의 메타데이터</text>
+  <g font-size="13" fill="#334155">
+    <text x="645" y="142">· 파일 <tspan font-weight="700">첫 줄의 ---</tspan> 부터 닫는 --- 까지 (첫 줄이 아니면 본문으로 취급)</text>
+    <text x="645" y="164">· 모든 필드는 선택, <tspan font-weight="700">description 만 권장</tspan></text>
+  </g>
+  <g font-size="13">
+    <text x="645" y="194" font-family="Consolas,'D2Coding',monospace" font-weight="700" fill="#312e81">name</text>
+    <text x="790" y="194" fill="#334155">/ 메뉴의 명령어 이름 (기본값 : 폴더명)</text>
+    <text x="645" y="218" font-family="Consolas,'D2Coding',monospace" font-weight="700" fill="#312e81">description</text>
+    <text x="790" y="218" fill="#334155"><tspan font-weight="700">무엇을 · 언제</tspan> → 클로드의 자동 호출 판단 근거</text>
+    <text x="645" y="242" font-family="Consolas,'D2Coding',monospace" font-weight="700" fill="#312e81">argument-hint</text>
+    <text x="790" y="242" fill="#334155">자동완성 때 보여 줄 인자 힌트</text>
+    <text x="645" y="266" font-family="Consolas,'D2Coding',monospace" font-weight="700" fill="#312e81">allowed-tools</text>
+    <text x="790" y="266" fill="#334155">스킬 실행 중 권한 확인 없이 쓸 도구</text>
+  </g>
+  <text x="645" y="296" font-size="12" fill="#64748b">그 외 : when_to_use, disable-model-invocation, user-invocable,</text>
+  <text x="645" y="314" font-size="12" fill="#64748b">model, effort, context, agent, hooks, paths, shell ...</text>
+
+  <!-- ================= 오른쪽 아래: 본문 설명 ================= -->
+  <rect x="620" y="345" width="560" height="285" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="620" y="345" width="8" height="285" fill="#16a34a"/>
+  <text x="645" y="374" font-size="16" font-weight="700" fill="#14532d">② 마크다운 본문 — 클로드가 따를 지시사항</text>
+
+  <g font-size="13">
+    <rect x="645" y="388" width="14" height="14" rx="3" fill="#c2410c"/>
+    <text x="667" y="400" font-weight="700" fill="#c2410c">!`명령어` 동적 컨텍스트 주입</text>
+    <text x="667" y="420" fill="#334155">클로드가 읽기 전에 명령을 실행하고, 그 출력으로 줄을 치환</text>
+
+    <rect x="645" y="436" width="14" height="14" rx="3" fill="#be185d"/>
+    <text x="667" y="448" font-weight="700" fill="#be185d">$ARGUMENTS · $0 · $1 인자 치환</text>
+    <text x="667" y="468" fill="#334155">/pr-summary 보안 → $ARGUMENTS 자리에 "보안" 이 들어감</text>
+
+    <rect x="645" y="484" width="14" height="14" rx="3" fill="#14532d"/>
+    <text x="667" y="496" font-weight="700" fill="#14532d">지시사항</text>
+    <text x="667" y="516" fill="#334155">무엇을 할지 간결하게 · 로드되면 대화 내내 컨텍스트에 남음</text>
+
+    <rect x="645" y="532" width="14" height="14" rx="3" fill="#1d4ed8"/>
+    <text x="667" y="544" font-weight="700" fill="#1d4ed8">부가 파일 링크</text>
+    <text x="667" y="564" fill="#334155">상세 문서는 별도 파일로 분리 → 필요할 때만 읽음</text>
+  </g>
+  <text x="645" y="606" font-size="12" fill="#64748b">SKILL.md 는 500줄 이하로 유지</text>
+
+  <!-- ================= 하단: 로드 시점 ================= -->
+  <text x="40" y="668" font-size="15" font-weight="700" fill="#0f172a">언제 컨텍스트에 들어가나</text>
+
+  <rect x="40" y="682" width="340" height="70" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="210" y="710" text-anchor="middle" font-size="14" font-weight="700" fill="#312e81">name · description</text>
+  <text x="210" y="732" text-anchor="middle" font-size="12" fill="#4f46e5">세션 시작부터 항상 (스킬 목록)</text>
+
+  <line x1="385" y1="717" x2="425" y2="717" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="430" y="682" width="340" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="600" y="710" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d">마크다운 본문</text>
+  <text x="600" y="732" text-anchor="middle" font-size="12" fill="#15803d">스킬이 호출될 때 (!`명령` 실행 · 인자 치환 후)</text>
+
+  <line x1="775" y1="717" x2="815" y2="717" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="820" y="682" width="340" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="990" y="710" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">부가 파일 (checklist.md 등)</text>
+  <text x="990" y="732" text-anchor="middle" font-size="12" fill="#1d4ed8">클로드가 필요하다고 판단할 때</text>
+
+  <text x="1160" y="772" text-anchor="end" font-size="11" fill="#94a3b8">출처 : code.claude.com/docs/en/skills</text>
+</svg>

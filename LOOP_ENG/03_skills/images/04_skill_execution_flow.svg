@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="740" fill="#ffffff"/>
+
+  <!-- 제목 -->
+  <text x="600" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">사용자 입력부터 SKILL.md 실행까지</text>
+  <text x="600" y="62" text-anchor="middle" font-size="13" fill="#64748b">명령 실행과 치환은 클로드 코드가 먼저 처리하고, 클로드는 완성된 결과만 받는다</text>
+
+  <!-- ================= 레인 ================= -->
+  <rect x="20" y="85" width="1160" height="110" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="20" y="205" width="1160" height="300" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+  <rect x="20" y="515" width="1160" height="120" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <text x="80" y="135" fill="#334155">사용자</text>
+    <text x="80" y="345" fill="#9a3412">클로드 코드</text>
+    <text x="80" y="365" font-size="12" font-weight="400" fill="#c2410c">(하네스)</text>
+    <text x="80" y="570" fill="#312e81">클로드</text>
+    <text x="80" y="590" font-size="12" font-weight="400" fill="#4f46e5">(모델)</text>
+  </g>
+  <line x1="140" y1="95" x2="140" y2="625" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+
+  <!-- ① 사용자 입력 -->
+  <rect x="160" y="97" width="260" height="86" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="175" y="120" font-size="14" font-weight="700" fill="#0f172a">① 사용자 입력</text>
+  <text x="175" y="145" font-family="Consolas,'D2Coding',monospace" font-size="14" font-weight="700" fill="#0f172a">/pr-summary 보안</text>
+  <text x="330" y="145" font-size="11" fill="#64748b">직접 호출</text>
+  <text x="175" y="170" font-size="14" fill="#0f172a">"이 PR 요약해줘"</text>
+  <text x="330" y="170" font-size="11" fill="#64748b">자동 호출</text>
+
+  <!-- ② 스킬 선택 -->
+  <rect x="160" y="225" width="260" height="140" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="175" y="250" font-size="14" font-weight="700" fill="#9a3412">② 스킬 선택</text>
+  <text x="175" y="276" font-size="12" font-weight="700" fill="#334155">직접 호출</text>
+  <text x="175" y="294" font-size="12" fill="#475569">/이름 으로 바로 선택</text>
+  <text x="175" y="320" font-size="12" font-weight="700" fill="#334155">자동 호출</text>
+  <text x="175" y="338" font-size="12" fill="#475569">클로드가 스킬 목록의 description 을</text>
+  <text x="175" y="355" font-size="12" fill="#475569">보고 이 스킬이 맞다고 판단</text>
+
+  <line x1="290" y1="183" x2="290" y2="221" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 자동 호출의 판단 근거 (모델 레인) -->
+  <rect x="160" y="530" width="260" height="90" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="175" y="555" font-size="13" font-weight="700" fill="#312e81">스킬 목록 (항상 컨텍스트에 있음)</text>
+  <text x="175" y="578" font-family="Consolas,'D2Coding',monospace" font-size="12" fill="#334155">pr-summary : Summarize</text>
+  <text x="175" y="596" font-family="Consolas,'D2Coding',monospace" font-size="12" fill="#334155">changes in a pull request...</text>
+  <path d="M290,526 V369" fill="none" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="298" y="455" font-size="11" fill="#4f46e5">자동 호출 시</text>
+  <text x="298" y="470" font-size="11" fill="#4f46e5">판단 근거</text>
+
+  <!-- ③ 렌더링 -->
+  <rect x="450" y="225" width="480" height="265" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="465" y="250" font-size="14" font-weight="700" fill="#9a3412">③ SKILL.md 렌더링 — 클로드가 보기 전에</text>
+
+  <!-- before -->
+  <text x="465" y="276" font-size="12" font-weight="700" fill="#64748b">SKILL.md 원본</text>
+  <rect x="465" y="284" width="200" height="150" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g font-family="Consolas,'D2Coding',monospace" font-size="12" fill="#0f172a">
+    <text x="475" y="306" font-weight="700">## Context</text>
+    <text x="475" y="328">- PR diff:</text>
+    <text x="475" y="348" font-weight="700" fill="#c2410c">!`gh pr diff`</text>
+    <text x="475" y="378" font-weight="700">## Your task</text>
+    <text x="475" y="400">Summarize this PR.</text>
+    <text x="475" y="420">Focus on: <tspan font-weight="700" fill="#be185d">$ARGUMENTS</tspan></text>
+  </g>
+
+  <!-- 변환 화살표 -->
+  <line x1="672" y1="359" x2="712" y2="359" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- after -->
+  <text x="720" y="276" font-size="12" font-weight="700" fill="#64748b">렌더링 결과</text>
+  <rect x="720" y="284" width="200" height="150" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g font-family="Consolas,'D2Coding',monospace" font-size="12" fill="#0f172a">
+    <text x="730" y="306" font-weight="700">## Context</text>
+    <text x="730" y="328">- PR diff:</text>
+    <rect x="726" y="336" width="188" height="36" rx="3" fill="#ffedd5"/>
+    <text x="730" y="350" fill="#9a3412">diff --git a/auth.py</text>
+    <text x="730" y="366" fill="#9a3412">+ def login(user): ...</text>
+    <text x="730" y="390" font-weight="700">## Your task</text>
+    <text x="730" y="408">Summarize this PR.</text>
+    <text x="730" y="426">Focus on: <tspan font-weight="700" fill="#be185d">보안</tspan></text>
+  </g>
+
+  <g font-size="12">
+    <rect x="465" y="448" width="12" height="12" rx="2" fill="#c2410c"/>
+    <text x="483" y="458" fill="#334155"><tspan font-weight="700" fill="#c2410c">!`명령`</tspan> 셸에서 실행 → 출력으로 치환</text>
+    <rect x="720" y="448" width="12" height="12" rx="2" fill="#be185d"/>
+    <text x="738" y="458" fill="#334155"><tspan font-weight="700" fill="#be185d">$ARGUMENTS</tspan> → 입력한 인자</text>
+    <text x="465" y="480" fill="#64748b">프론트매터 설정 적용 (allowed-tools 등)</text>
+  </g>
+
+  <line x1="424" y1="295" x2="446" y2="295" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ④ 대화에 주입 -->
+  <rect x="960" y="225" width="200" height="140" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="975" y="250" font-size="14" font-weight="700" fill="#9a3412">④ 대화에 주입</text>
+  <text x="975" y="276" font-size="12" fill="#475569">렌더링 결과가</text>
+  <text x="975" y="294" font-size="12" font-weight="700" fill="#334155">하나의 메시지 로 들어감</text>
+  <text x="975" y="320" font-size="12" fill="#475569">이후 턴에도 남아 있으며</text>
+  <text x="975" y="338" font-size="12" fill="#475569">파일은 다시 읽지 않음</text>
+
+  <line x1="934" y1="295" x2="956" y2="295" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ⑤ 클로드 작업 -->
+  <rect x="450" y="530" width="710" height="90" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="465" y="555" font-size="14" font-weight="700" fill="#312e81">⑤ 클로드가 지시대로 작업 — 에이전트 루프</text>
+  <text x="465" y="580" font-size="13" fill="#334155">실제 diff 를 근거로 "보안" 관점의 요약 작성 · 필요하면 allowed-tools 의 도구(gh 등)를 추가로 사용</text>
+  <text x="465" y="603" font-size="12" fill="#4f46e5">클로드는 명령어 !`gh pr diff` 가 아니라 그 출력만 본다</text>
+
+  <path d="M1060,369 V526" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 결과 → 사용자 -->
+  <path d="M1160,575 H1172 V140 H424" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="1150" y="130" text-anchor="end" font-size="12" fill="#64748b">⑥ 결과를 사용자에게 응답</text>
+
+  <!-- 하단 규칙 -->
+  <rect x="20" y="650" width="1160" height="70" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="677" font-size="13" font-weight="700" fill="#0f172a">동적 컨텍스트 주입 규칙</text>
+  <text x="40" y="701" font-size="12" fill="#475569">! 는 줄 맨 앞 또는 공백 뒤에서만 인식 · 여러 줄은 ```! 블록 · 출력은 평문으로 삽입되고 다시 실행되지 않음 · 셸은 shell 필드로 지정 · disableSkillShellExecution 으로 끄기</text>
+  <text x="1160" y="734" text-anchor="end" font-size="11" fill="#94a3b8">출처 : code.claude.com/docs/en/skills</text>
+</svg>
